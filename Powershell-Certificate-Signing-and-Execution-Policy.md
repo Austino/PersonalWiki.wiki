@@ -20,7 +20,7 @@ You can get the PS execution policy on your PC by running:
 on a PS terminal.
 
 ## Changing an execution policy
-You can change your execution policy by running this code.
+You can change your execution policy by running a Set-ExecutionPolicy code.
 
 `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine`
 
