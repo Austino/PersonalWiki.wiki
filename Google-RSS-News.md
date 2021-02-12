@@ -145,7 +145,7 @@ q param: q=SpaceX%20OR%20Boeing (q=SpaceX OR Boeing)
 
 The URL-escaped version of + (a plus sign) is %2B"
 
-4.2. Advanced search with a time range
+#### 4.2. Advanced search with a time range
 
 I mentioned before that Google News RSS page can return only up to 100 results. So, if you want to scrape some data for your project you would need more than that. How? By iterating your query by some time range.
 
@@ -167,7 +167,7 @@ when parameter sets the time range for the published datetime. I could not find 
 
 For example, all articles about Boeing for the past hour: https://news.google.com/rss/search?q=Boeing+when:1h&ceid=US:en&hl=en-US&gl=US
 
-4.3. Not just the q parameter 
+#### 4.3. Not just the q parameter 
 
 allintext
 
@@ -193,18 +193,6 @@ allinurl
 
 The allinurl: query term restricts search results to documents that contain all of the query words in the document URL. To use the allinurl: query term, include allinurl: at the start of your search query.
 
-Here is a nice example of how you can use this parameter to get the news from Reuters (or any other news website which does not support RSS)
+Here is a [nice example](https://codarium.substack.com/p/returning-the-killed-rss-of-reuters) of how you can use this parameter to get the news from Reuters (or any other news website which does not support RSS)
 
-______
-
-    Let me know if there is something I missed at artem [at] newscatcherapi.com
-
-______
-
-We're NewsCatcherAPI team: we're building the best news search engine API. Our News API is used by over 350 users for:
-
-    Algotrading
-    PR & Media Monitoring
-    Custom News Aggregators
-    Market Research & Analysis
-    ML projects
+[Source.](https://newscatcherapi.com/blog/google-news-rss-search-parameters-the-missing-documentaiton)
